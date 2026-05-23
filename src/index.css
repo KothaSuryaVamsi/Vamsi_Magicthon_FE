@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+
+:root {
+  --vh: 1vh;
+}
+
+body {
+  @apply bg-surface text-white font-sans antialiased;
+  min-height: calc(var(--vh, 1vh) * 100);
+}
+
+/* Skeleton loading animation */
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.skeleton {
+  background: linear-gradient(90deg, #1a1a2e 25%, #2a2a4e 50%, #1a1a2e 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+/* Meme reveal animation */
+@keyframes meme-reveal {
+  0% { clip-path: inset(0 0 100% 0); opacity: 0; }
+  20% { clip-path: inset(0 0 60% 0); opacity: 1; }
+  50% { clip-path: inset(0 0 20% 0); }
+  100% { clip-path: inset(0 0 0% 0); }
+}
+
+.animate-meme-reveal {
+  animation: meme-reveal 2.5s ease-out forwards;
+}

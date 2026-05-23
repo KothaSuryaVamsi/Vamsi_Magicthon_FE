@@ -1,0 +1,106 @@
+[
+  {
+    "id": "classic_top_bottom",
+    "name": "Classic Meme",
+    "description": "Impact font, white text top & bottom",
+    "layout": {
+      "text_top": {
+        "x": "50%", "y": "8%", "width": "90%",
+        "fontSize": 40, "fontFamily": "Impact",
+        "fill": "white", "stroke": "black", "strokeWidth": 3,
+        "textAlign": "center", "originX": "center"
+      },
+      "text_bottom": {
+        "x": "50%", "y": "92%", "width": "90%",
+        "fontSize": 40, "fontFamily": "Impact",
+        "fill": "white", "stroke": "black", "strokeWidth": 3,
+        "textAlign": "center", "originX": "center"
+      }
+    }
+  },
+  {
+    "id": "modern_clean",
+    "name": "Modern Clean",
+    "description": "Clean white text on dark bottom bar",
+    "layout": {
+      "text_top": null,
+      "text_bottom": {
+        "x": "50%", "y": "88%", "width": "90%",
+        "fontSize": 28, "fontFamily": "Arial",
+        "fill": "white", "stroke": "", "strokeWidth": 0,
+        "textAlign": "center", "originX": "center"
+      }
+    }
+  },
+  {
+    "id": "demotivational",
+    "name": "Demotivational",
+    "description": "Bold title + italic subtitle below",
+    "layout": {
+      "text_top": {
+        "x": "50%", "y": "10%", "width": "90%",
+        "fontSize": 36, "fontFamily": "Georgia",
+        "fill": "white", "stroke": "", "strokeWidth": 0,
+        "textAlign": "center", "originX": "center"
+      },
+      "text_bottom": {
+        "x": "50%", "y": "93%", "width": "90%",
+        "fontSize": 20, "fontFamily": "Georgia",
+        "fill": "#cccccc", "stroke": "", "strokeWidth": 0,
+        "textAlign": "center", "originX": "center"
+      }
+    }
+  },
+  {
+    "id": "caption_above",
+    "name": "Caption Above",
+    "description": "Bold text at top on purple bar",
+    "layout": {
+      "text_top": {
+        "x": "50%", "y": "6%", "width": "90%",
+        "fontSize": 30, "fontFamily": "Arial",
+        "fill": "white", "stroke": "", "strokeWidth": 0,
+        "textAlign": "center", "originX": "center"
+      },
+      "text_bottom": null
+    }
+  },
+  {
+    "id": "side_by_side",
+    "name": "Side-by-Side",
+    "description": "Left label vs Right label",
+    "layout": {
+      "text_top": {
+        "x": "25%", "y": "50%", "width": "40%",
+        "fontSize": 24, "fontFamily": "Arial",
+        "fill": "white", "stroke": "black", "strokeWidth": 2,
+        "textAlign": "center", "originX": "center"
+      },
+      "text_bottom": {
+        "x": "75%", "y": "50%", "width": "40%",
+        "fontSize": 24, "fontFamily": "Arial",
+        "fill": "white", "stroke": "black", "strokeWidth": 2,
+        "textAlign": "center", "originX": "center"
+      }
+    }
+  },
+  {
+    "id": "reaction_label",
+    "name": "Reaction Label",
+    "description": "Red labels pointing at things",
+    "layout": {
+      "text_top": {
+        "x": "20%", "y": "20%", "width": "35%",
+        "fontSize": 20, "fontFamily": "Comic Sans MS",
+        "fill": "#ff4444", "stroke": "white", "strokeWidth": 1,
+        "textAlign": "left", "originX": "left"
+      },
+      "text_bottom": {
+        "x": "55%", "y": "75%", "width": "40%",
+        "fontSize": 20, "fontFamily": "Comic Sans MS",
+        "fill": "#ff4444", "stroke": "white", "strokeWidth": 1,
+        "textAlign": "left", "originX": "left"
+      }
+    }
+  }
+]
